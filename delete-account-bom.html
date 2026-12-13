@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>봄 계정 삭제</title>
+  <meta name="description" content="봄 (부모님 AI 비서) 계정과 데이터를 지우는 방법" />
+  <style>
+    :root {
+      --fg: #111;
+      --muted: #666;
+      --bg: #fff;
+      --border: #e5e7eb;
+      --link: #2563eb;
+      --codebg: #f6f8fa;
+      --todo: #fff3a3;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    .container { max-width: 880px; margin: 0 auto; padding: 28px 16px 64px; }
+    header { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.2px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    nav.toc { margin: 18px 0 26px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; background: #fafafa; }
+    nav.toc strong { display: block; margin-bottom: 8px; }
+    nav.toc ol, nav.toc ul { margin: 0 0 0 18px; padding: 0; }
+    nav.toc a { color: var(--link); text-decoration: none; }
+    nav.toc a:hover { text-decoration: underline; }
+    section { margin: 26px 0; padding-top: 6px; }
+    h2 { font-size: 18px; margin: 18px 0 10px; letter-spacing: -0.1px; }
+    h3 { font-size: 16px; margin: 16px 0 8px; }
+    ul, ol { margin: 8px 0 0 18px; padding: 0; }
+    li { margin: 6px 0; }
+    .note { border-left: 3px solid var(--border); padding: 10px 12px; margin: 10px 0; color: var(--muted); background: #fcfcfc; border-radius: 8px; }
+    .badge { display: inline-block; font-size: 12px; padding: 2px 8px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); margin-left: 8px; vertical-align: middle; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 10px; border: 1px solid var(--border); border-radius: 10px; }
+    table { border-collapse: collapse; width: 100%; min-width: 640px; }
+    .table-wrap.narrow table { min-width: 0; }
+    th, td { border-bottom: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; font-size: 14px; }
+    th { background: #fafafa; white-space: nowrap; }
+    tr:last-child td { border-bottom: 0; }
+    a { color: var(--link); }
+    mark.todo { background: var(--todo); color: #5a4500; padding: 1px 4px; border-radius: 4px; font-size: 0.95em; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+    footer a { margin-right: 12px; }
+    code { background: var(--codebg); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; }
+    .signin { display: flex; flex-direction: column; gap: 12px; margin: 14px 0; max-width: 360px; }
+    .btn { display: block; width: 100%; min-height: 44px; padding: 10px 14px; font-size: 16px; font-weight: 600; border-radius: 10px; border: 1px solid var(--fg); background: var(--bg); color: var(--fg); cursor: pointer; font-family: inherit; }
+    .btn.apple { background: #000; color: #fff; border-color: #000; }
+    .btn.danger { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+    .btn:disabled { opacity: 0.5; cursor: default; }
+    .gwrap { min-height: 44px; }
+    .panel { border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin: 14px 0; max-width: 520px; }
+    .panel.warn { border-color: #b91c1c; }
+    .panel .row { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+    .panel .row .btn { width: auto; flex: 1 1 140px; }
+    .status { margin: 10px 0; font-weight: 600; }
+    .status.err { color: #b91c1c; }
+    .status.ok { color: #166534; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>봄 계정 삭제</h1>
+      <div class="meta">
+        서비스명: <strong>봄 (부모님 AI 비서)</strong><br/>
+        운영자: <strong>블루윈드(Bluewind)</strong><br/>
+        문의: <strong><a href="mailto:booroowind@gmail.com">booroowind@gmail.com</a></strong>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="목차">
+      <strong>목차</strong>
+      <ol>
+        <li><a href="#inapp">앱에서 지우기</a></li>
+        <li><a href="#web">앱을 이미 지우셨다면 (웹에서 지우기)</a></li>
+        <li><a href="#sub">구독 해지</a></li>
+        <li><a href="#after">지운 뒤</a></li>
+      </ol>
+    </nav>
+
+    <section id="inapp">
+      <h2>1. 앱에서 지우기</h2>
+      <p>계정은 자녀분 폰의 봄 앱(자녀 역할)에 있습니다.</p>
+      <ol>
+        <li>자녀분 폰에서 봄을 엽니다.</li>
+        <li><strong>설정 → 계정 삭제</strong>를 누릅니다.</li>
+      </ol>
+      <p>이렇게 하면 계정과 가족 데이터가 지워지고, 부모님 기기 연결도 끊깁니다.</p>
+      <div class="table-wrap narrow">
+        <table aria-label="지워지는 데이터">
+          <thead>
+            <tr><th>지워지는 것</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>계정 (애플·구글 계정 식별값의 해시)</td></tr>
+            <tr><td>연결 정보</td></tr>
+            <tr><td>긴급 기록</td></tr>
+            <tr><td>신고 기록</td></tr>
+            <tr><td>동의 기록</td></tr>
+            <tr><td>보여주기 암호문과 키</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li>애플 로그인 계정은 삭제 때 애플에 로그인 연결 취소를 요청합니다.</li>
+        <li>구글 로그인 계정은 저희가 구글 토큰을 받은 적이 없어 취소할 것이 없고, 구글 계정 설정의 "Google 계정으로 로그인한 앱" 목록에서 직접 지우실 수 있습니다.</li>
+        <li>부모님 쪽에서는 부모님 기기 대기 화면 빈 곳을 2초 길게 눌러 숨은 메뉴의 "연결 끊기"로 연결을 끊고 동의 기록을 지울 수 있습니다 (두 번 확인).</li>
+      </ul>
+    </section>
+
+    <section id="web">
+      <h2>2. 앱을 이미 지우셨다면 (웹에서 지우기)</h2>
+      <p>봄 앱에 로그인할 때 쓰신 계정(애플 또는 구글)으로 여기서 로그인하면 바로 지울 수 있습니다. 지우는 내용은 앱에서 지울 때와 같습니다.</p>
+      <ul>
+        <li>로그인은 본인 확인에만 씁니다. 이름·이메일은 받지 않습니다.</li>
+        <li>앱에서 쓰신 것과 <strong>같은 계정</strong>으로 로그인해 주세요. 다른 계정이면 "봄 계정이 없어요"라고 나옵니다.</li>
+        <li><strong>앱스토어·구글 Play 구독은 여기서 지워도 해지되지 않습니다.</strong> 아래 3장처럼 따로 해지해 주세요.</li>
+      </ul>
+      <p><mark class="todo">확인 필요: 서버 주소(API_BASE)가 정해지지 않아 아직 동작하지 않음 — 이 파일 아래 스크립트의 상수 (서버 배포 뒤 채움)</mark></p>
+
+      <div id="step-signin" class="signin">
+        <button type="button" id="apple-btn" class="btn apple"> Apple로 로그인해 삭제</button>
+        <div>
+          <div style="font-size:14px;color:var(--muted);margin-bottom:6px;">Google로 로그인해 삭제</div>
+          <div id="google-btn" class="gwrap"></div>
+        </div>
+      </div>
+
+      <div id="step-confirm1" class="panel warn" hidden>
+        <p style="margin:0;"><strong>정말 지울까요? 되돌릴 수 없어요.</strong></p>
+        <p style="margin:8px 0 0;">계정과 가족 데이터(연결 정보, 긴급 기록, 신고 기록, 보여주기 암호문과 키)가 지워지고, 부모님 폰 연결도 끊깁니다.</p>
+        <div class="row">
+          <button type="button" id="confirm1-yes" class="btn danger">네, 계속할게요</button>
+          <button type="button" class="btn cancel">취소</button>
+        </div>
+      </div>
+
+      <div id="step-confirm2" class="panel warn" hidden>
+        <p style="margin:0;"><strong>마지막 확인</strong></p>
+        <label style="display:flex;gap:8px;align-items:flex-start;margin-top:8px;">
+          <input type="checkbox" id="confirm2-check" style="margin-top:6px;" />
+          <span>지우면 되돌릴 수 없고, 앱스토어·구글 Play 구독은 제가 따로 해지해야 한다는 것을 알았어요.</span>
+        </label>
+        <div class="row">
+          <button type="button" id="confirm2-yes" class="btn danger" disabled>지금 지우기</button>
+          <button type="button" class="btn cancel">취소</button>
+        </div>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <noscript><p class="status err">이 기능은 자바스크립트가 켜져 있어야 합니다.</p></noscript>
+      <p>로그인이 안 되거나 문제가 있으면 <a href="mailto:booroowind@gmail.com">booroowind@gmail.com</a>으로 알려 주세요.</p>
+    </section>
+
+    <section id="sub">
+      <h2>3. 구독 해지</h2>
+      <p><strong>계정을 지워도 구독은 자동으로 해지되지 않습니다.</strong> 앱스토어·구글 Play의 구독 관리에서 따로 해지해 주세요. 환불은 각 스토어 정책을 따릅니다.</p>
+    </section>
+
+    <section id="after">
+      <h2>4. 지운 뒤</h2>
+      <p>지운 데이터도 Cloudflare 복원 기능 때문에 <strong>최대 30일</strong> 업체 저장소에 남을 수 있고, 그 뒤 사라집니다.</p>
+      <p>동의 기록은 다툼이 생겼을 때 동의를 받았다는 것을 보이려고 <strong>종류·문구 버전·시각만 1년</strong> 남기고 지웁니다. 이름·연락처·대화 내용은 남기지 않습니다.</p>
+      <p>자세한 내용은 <a href="privacy-bom.html#s6">개인정보 처리방침 6장</a>을 봐 주세요.</p>
+    </section>
+
+    <footer>
+      <div><a href="bom.html">봄 소개</a><a href="privacy-bom.html">개인정보 처리방침</a><a href="term-bom.html">이용약관</a></div>
+      <div style="margin-top:8px;">© 블루윈드(Bluewind)</div>
+    </footer>
+  </div>
+  <!-- 애플·구글 공식 로그인 스크립트만 쓴다 -->
+  <script src="https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/ko_KR/appleid.auth.js" async></script>
+  <script src="https://accounts.google.com/gsi/client" async></script>
+  <script>
+  (function () {
+    "use strict";
+    // TODO(배포 주소 미정): 봄 서버 주소. 정해지면 이 한 줄만 바꾼다 (app/API.md G2)
+    var API_BASE = "https://TODO-bom-server.example";
+    // 애플 개발자 Services ID "Bom Web" (서버 APPLE_WEB_SERVICES_ID와 같은 값, 2026-12-13 만듦)
+    var APPLE_SERVICES_ID = "org.bluewind.parentai.web";
+    // 구글 웹 OAuth 클라이언트 "봄 서버" (서버 GOOGLE_CLIENT_ID와 같은 값, 비밀값 아님)
+    var GOOGLE_CLIENT_ID = "62772188129-mndgrauue76p8d9nnfgq7oj9c2lel7tm.apps.googleusercontent.com";
+    // 애플 Services ID에 등록한 Return URL (팝업이어도 필요)
+    var APPLE_REDIRECT_URI = "https://www.blue-wind.org/delete-account-bom.html";
+
+    var $ = function (id) { return document.getElementById(id); };
+    var pending = null; // { provider, idToken, rawNonce, appleAuthorizationCode }
+    var googleNonce = null;
+
+    function setStatus(text, kind) {
+      var el = $("status");
+      el.textContent = text || "";
+      el.className = "status" + (kind ? " " + kind : "");
+    }
+    function show(step) {
+      ["step-signin", "step-confirm1", "step-confirm2"].forEach(function (id) { $(id).hidden = id !== step; });
+    }
+    function reset(msg, kind) {
+      pending = null;
+      $("confirm2-check").checked = false;
+      $("confirm2-yes").disabled = true;
+      show("step-signin");
+      setStatus(msg || "", kind);
+      newGoogleNonce();
+    }
+    // rawNonce: 무작위 32바이트 b64url. 애플·구글에는 SHA-256 hex를 넘기고, 서버에는 rawNonce를 보낸다
+    function randomNonce() {
+      var b = new Uint8Array(32);
+      crypto.getRandomValues(b);
+      return btoa(String.fromCharCode.apply(null, b)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    }
+    function sha256Hex(s) {
+      return crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)).then(function (h) {
+        return Array.prototype.map.call(new Uint8Array(h), function (x) { return ("0" + x.toString(16)).slice(-2); }).join("");
+      });
+    }
+    function signedIn(p) {
+      pending = p;
+      setStatus("");
+      show("step-confirm1");
+    }
+
+    // ── 애플 (Sign in with Apple JS, 팝업) ──
+    $("apple-btn").addEventListener("click", function () {
+      if (!window.AppleID) { setStatus("애플 로그인을 불러오지 못했어요. 잠시 뒤 다시 해 주세요.", "err"); return; }
+      var raw = randomNonce();
+      sha256Hex(raw).then(function (hashed) {
+        AppleID.auth.init({ clientId: APPLE_SERVICES_ID, scope: "", redirectURI: APPLE_REDIRECT_URI, state: randomNonce(), nonce: hashed, usePopup: true });
+        return AppleID.auth.signIn();
+      }).then(function (res) {
+        var a = res && res.authorization;
+        if (!a || !a.id_token) throw new Error("no_token");
+        signedIn({ provider: "apple", idToken: a.id_token, rawNonce: raw, appleAuthorizationCode: a.code || null });
+      }).catch(function (e) {
+        if (e && e.error === "popup_closed_by_user") return;
+        setStatus("애플 로그인이 되지 않았어요. 다시 해 주세요.", "err");
+      });
+    });
+
+    // ── 구글 (Google Identity Services) ──
+    function newGoogleNonce() {
+      googleNonce = randomNonce();
+      return sha256Hex(googleNonce).then(function (hashed) {
+        if (!window.google || !google.accounts || !google.accounts.id) return;
+        var raw = googleNonce;
+        google.accounts.id.initialize({
+          client_id: GOOGLE_CLIENT_ID,
+          nonce: hashed,
+          ux_mode: "popup",
+          auto_select: false,
+          cancel_on_tap_outside: true,
+          callback: function (r) {
+            if (!r || !r.credential) { setStatus("구글 로그인이 되지 않았어요. 다시 해 주세요.", "err"); return; }
+            signedIn({ provider: "google", idToken: r.credential, rawNonce: raw });
+          },
+        });
+        google.accounts.id.renderButton($("google-btn"), { type: "standard", theme: "outline", size: "large", text: "signin_with", shape: "rectangular", locale: "ko", width: 320 });
+      });
+    }
+    function waitGoogle(n) {
+      if (window.google && google.accounts && google.accounts.id) { newGoogleNonce(); return; }
+      if (n > 50) { $("google-btn").textContent = "구글 로그인을 불러오지 못했어요. 새로고침해 주세요."; return; }
+      setTimeout(function () { waitGoogle(n + 1); }, 200);
+    }
+    waitGoogle(0);
+
+    // ── 두 번 확인 ──
+    Array.prototype.forEach.call(document.querySelectorAll(".cancel"), function (b) {
+      b.addEventListener("click", function () { reset("지우지 않았어요.", null); });
+    });
+    $("confirm1-yes").addEventListener("click", function () { show("step-confirm2"); });
+    $("confirm2-check").addEventListener("change", function () { $("confirm2-yes").disabled = !this.checked; });
+
+    var MESSAGES = {
+      apple_token_invalid: "로그인 확인이 끝났거나 맞지 않아요. 다시 로그인해 주세요.",
+      google_token_invalid: "로그인 확인이 끝났거나 맞지 않아요. 다시 로그인해 주세요.",
+      rate_limited: "시도가 너무 많아요. 한 시간 뒤 다시 해 주세요.",
+      upstream_unavailable: "애플·구글 확인이 잠시 안 돼요. 잠시 뒤 다시 해 주세요.",
+      not_implemented: "아직 이 로그인으로는 지울 수 없어요. 문의 메일로 알려 주세요.",
+    };
+
+    $("confirm2-yes").addEventListener("click", function () {
+      if (!pending) { reset(); return; }
+      var btn = this;
+      btn.disabled = true;
+      setStatus("지우는 중이에요…");
+      fetch(API_BASE + "/v1/web/account/delete", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(pending),
+        credentials: "omit",
+      }).then(function (r) { return r.json(); }).then(function (j) {
+        if (j && j.ok && j.data && j.data.deleted) {
+          pending = null;
+          ["step-signin", "step-confirm1", "step-confirm2"].forEach(function (id) { $(id).hidden = true; });
+          setStatus("지웠어요. 앱스토어·구글 Play 구독이 있다면 따로 해지해 주세요.", "ok");
+        } else if (j && j.ok && j.data && !j.data.found) {
+          reset("이 계정으로 만든 봄 계정이 없어요. 앱에서 쓰신 계정으로 로그인했는지 확인해 주세요.", "err");
+        } else {
+          reset((j && MESSAGES[j.error]) || "지우지 못했어요. 잠시 뒤 다시 해 주세요.", "err");
+        }
+      }).catch(function () {
+        reset("서버에 닿지 못했어요. 잠시 뒤 다시 해 주세요.", "err");
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
